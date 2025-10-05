@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BloomWatch Alerts</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Chart.js for charts -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>BloomWatch Alerts</h1>
+    <nav>
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="map.html" class="nav-link">Map</a>
+      <a href="chart.html" class="nav-link">Chart</a>
+      <a href="alerts.html" class="nav-link">Alerts</a>
+      <a href="flowers.html" class="nav-link">Agricultural Flowers</a>
+      <a href="vegetation.html" class="nav-link">Vegetation Monitoring</a>
+      <a href="about.html" class="nav-link">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Current Alerts</h2>
+    <p>Monitor real-time bloom alerts for key agricultural flowers in Karnataka. The bar chart below updates every 5 seconds to show current alert levels for Jasmine, Sunflower, Coffee Blossom, Magnolia Champaca, Chrysanthemum, and Crossandra Infundibuliformis, helping track potential bloom intensity issues.</p>
+
+    <!-- Alerts Section -->
+    <section id="alerts-section">
+      <canvas id="alertChart"></canvas>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

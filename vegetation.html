@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BloomWatch - Vegetation Monitoring</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>BloomWatch</h1>
+    <nav>
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="map.html" class="nav-link">Map</a>
+      <a href="chart.html" class="nav-link">Chart</a>
+      <a href="alerts.html" class="nav-link">Alerts</a>
+      <a href="flowers.html" class="nav-link">Agricultural Flowers</a>
+      <a href="vegetation.html" class="nav-link">Vegetation Monitoring</a>
+      <a href="about.html" class="nav-link">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="vegetation">
+      <h2>Real-Time Vegetation Monitoring</h2>
+      <p>Monitor Earth's vegetation changes using NASA satellite data, focused on Karnataka, India. Track phenological shifts, blooming events, and crop patterns.</p>
+
+      <div class="vegetation-map">
+        <h3>Vegetation Map</h3>
+        <div id="vegetationMap" style="height: 400px;"></div>
+      </div>
+
+      <div class="vegetation-chart">
+        <h3>NDVI Trends</h3>
+        <canvas id="ndviChart"></canvas>
+      </div>
+
+      <div class="vegetation-alerts">
+        <h3>Phenological Alerts</h3>
+        <div id="alertsContainer"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="vegetationPipeline.js"></script>
+</body>
+</html>

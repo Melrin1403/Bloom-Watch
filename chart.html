@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BloomWatch - Charts</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Chart.js for charts -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>BloomWatch</h1>
+    <nav>
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="map.html" class="nav-link">Map</a>
+      <a href="chart.html" class="nav-link">Chart</a>
+      <a href="alerts.html" class="nav-link">Alerts</a>
+      <a href="flowers.html" class="nav-link">Agricultural Flowers</a>
+      <a href="vegetation.html" class="nav-link">Vegetation Monitoring</a>
+      <a href="about.html" class="nav-link">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Charts Section -->
+    <section id="charts">
+      <h2>Bloom Trends</h2>
+      <p>This chart shows the seasonal variation of bloom intensity in Karnataka over the months of the year. Higher values indicate stronger or more widespread blooms during those months.</p>
+      <canvas id="trendChart"></canvas>
+    </section>
+
+    <!-- NDVI Trend Visualization Section -->
+    <section id="ndvi">
+      <h2>NDVI Trend Visualization</h2>
+      <p>The NDVI (Normalized Difference Vegetation Index) trend visualization tracks vegetation health and density over time for a selected location. It helps monitor plant growth patterns, which can correlate with bloom intensity and environmental conditions in Karnataka.</p>
+      <div class="ndvi-controls">
+        <label for="latInput">Latitude:</label>
+        <input type="number" id="latInput" step="0.01" placeholder="e.g., 20.59">
+        <label for="lonInput">Longitude:</label>
+        <input type="number" id="lonInput" step="0.01" placeholder="e.g., 78.96">
+        <button id="fetchNdviBtn">Fetch NDVI Trend</button>
+        <button id="exportNdviBtn">Export to CSV</button>
+      </div>
+      <canvas id="ndviChart"></canvas>
+
+      <!-- Layer Toggle Controls -->
+      <div id="layerToggle" class="layer-toggle">
+        <h3>Toggle Satellite Layers</h3>
+        <p>The toggle satellite layers allow overlaying additional remote sensing data, such as MODIS NDVI for vegetation monitoring and Chlorophyll levels for assessing plant health, to enhance the analysis of bloom patterns and environmental factors.</p>
+        <label><input type="checkbox" id="modisNdviLayer"> MODIS NDVI</label>
+        <label><input type="checkbox" id="chlorophyllLayer"> Chlorophyll</label>
+      </div>
+
+      <!-- Mini Dashboard Panel -->
+      <div id="miniDashboard" class="mini-dashboard">
+        <h3>Mini Dashboard</h3>
+        <p>The mini dashboard provides a quick summary of key NDVI metrics, including average vegetation index, current bloom status, and the timing of the last satellite data pass, for rapid assessment of environmental and bloom conditions.</p>
+        <p><strong>Average NDVI:</strong> <span id="avgNdvi">N/A</span></p>
+        <p><strong>Bloom Status:</strong> <span id="bloomStatus">N/A</span></p>
+        <p><strong>Last Satellite Pass:</strong> <span id="lastPass">N/A</span></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
